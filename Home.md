@@ -1,26 +1,5 @@
 ## **🎮 Minecraft Server Utility - Complete Documentation**
 
----
-
-# **📋 Table of Contents**
-1. [Introduction & Features](#introduction--features)
-2. [Installation](#installation)
-3. [Quick Start Guide](#Quick-Start)
-4. [API Reference](#api-reference)
-5. [Advanced Usage](#advanced-usage)
-6. [Discord Bot Integration](#discord-bot-integration)
-7. [CLI Tool Usage](#cli-tool-usage)
-8. [Web API Server](#web-api-server)
-9. [Error Handling](#error-handling)
-10. [Examples & Recipes](#examples--recipes)
-11. [Development Guide](#development-guide)
-12. [Troubleshooting](#troubleshooting)
-13. [FAQs](#faqs)
-14. [Changelog](#changelog)
-15. [Contributing](#contributing)
-
----
-
 # **📖 Introduction & Features**
 
 ## **What is Minecraft Server Utility?**
