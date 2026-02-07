@@ -5,7 +5,7 @@
 # **📋 Table of Contents**
 1. [Introduction & Features](#introduction--features)
 2. [Installation](#installation)
-3. [Quick Start Guide](#quick-start-guide)
+3. [Quick Start Guide](#Quick-Start)
 4. [API Reference](#api-reference)
 5. [Advanced Usage](#advanced-usage)
 6. [Discord Bot Integration](#discord-bot-integration)
